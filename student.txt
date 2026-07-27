@@ -1,0 +1,6 @@
+roll no,sname,course,college
+1,venkat,mca,anmk
+2,nani,mba,au
+3,deva,eee,jntu
+4,siva,ece,yvu
+5,subbu,cse,svce
